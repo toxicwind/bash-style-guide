@@ -47,7 +47,7 @@ for the exact violation the rule targets (with a `# shellcheck disable=` + reaso
 in the Avoid half).
 
 ## Provenance
-Derivation: <upstream source from docs/forked-from/, or `estate-original`>.
+Derivation: <upstream source from docs/forked-from/, or `Pens-original`>.
 Adjacent rules: R-xxx (relation: strengthens | contradicts | orthogonal).
 
 ## Non-goals

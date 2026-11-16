@@ -1,6 +1,6 @@
 # Sources
 
-Every rule in the estate bash-style-guide derives from or is inspired by
+Every rule in the Pens bash-style-guide derives from or is inspired by
 one of the following. Rule-to-source mapping is inline in the README.
 
 | Source | Deeplink |

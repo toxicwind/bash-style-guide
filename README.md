@@ -1,8 +1,8 @@
 <div align="center">
 
-# estate - bash-style-guide
+# Pens - bash-style-guide
 
-**A style guide for writing safe, predictable, portable Bash in the estate.**
+**A style guide for writing safe, predictable, portable Bash in the Pens.**
 
 [![Forked from bahamas10](https://img.shields.io/badge/forked%20from-bahamas10-blue?style=for-the-badge)](https://github.com/bahamas10/bash-style-guide)
 [![Forked from asc4asc](https://img.shields.io/badge/forked%20from-asc4asc-blue?style=for-the-badge)](https://github.com/asc4asc/bash-style-guide)
@@ -63,7 +63,7 @@ Use `#!/usr/bin/env bash`. Never `#!/bin/bash`, never `#!/bin/sh`.
 
 **2 spaces. No tabs.**
 
-**Why.** bahamas10 uses tabs. asc4asc changed to 2 spaces because "spaces (2) because I often change the editor and the system". The estate follows asc4asc. Tabs render at different widths across tools, which breaks diff review and LLM token alignment.
+**Why.** bahamas10 uses tabs. asc4asc changed to 2 spaces because "spaces (2) because I often change the editor and the system". The Pens follows asc4asc. Tabs render at different widths across tools, which breaks diff review and LLM token alignment.
 
 **R-201.** Two spaces per level. No tabs.
 
@@ -186,7 +186,7 @@ count=$((count + 1))     # correct: assignment rc is 0
 
 **State why, not what. A comment that narrates the line below it is deleted, not edited.**
 
-**Why.** [sarev/scale](https://github.com/sarev/scale) runs a restatement filter: "A comment that just narrates the line below it (increment the counter) is rejected." The estate adopts this standard.
+**Why.** [sarev/scale](https://github.com/sarev/scale) runs a restatement filter: "A comment that just narrates the line below it (increment the counter) is rejected." The Pens adopts this standard.
 
 **Correct.**
 
@@ -323,7 +323,7 @@ This guide is a fork and synthesis. The sources are documented under [`docs/fork
 | ShellCheck | [shellcheck.net/wiki/SC2273](https://www.shellcheck.net/wiki/SC2273) | Separator rule |
 | Google | [google.github.io/styleguide/shell.xml](https://google.github.io/styleguide/shell.xml) | 80-col, function names |
 
-**R-1601.** New rules must cite the upstream they derive from or be marked `estate-original`.
+**R-1601.** New rules must cite the upstream they derive from or be marked `Pens-original`.
 
 ---
 

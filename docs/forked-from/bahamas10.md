@@ -14,7 +14,7 @@ Source: https://github.com/bahamas10/bash-style-guide
 
 ## Rules deliberately dropped
 
-- Indentation: upstream uses tabs. The estate follows asc4asc (2 spaces).
+- Indentation: upstream uses tabs. The Pens follows asc4asc (2 spaces).
   Rationale in README R-201.
 
 ## Quoted text from upstream

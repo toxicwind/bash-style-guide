@@ -11,4 +11,4 @@ Source: https://github.com/easybash/bash-coding-style-guide
 ## Notes
 
 easybash is based on the Google Shell Style Guide. Where it agrees with
-bahamas10 and guitarrapc, the estate follows the consensus.
+bahamas10 and guitarrapc, the Pens follows the consensus.

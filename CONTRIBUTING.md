@@ -15,7 +15,7 @@ area. Renumbering is forbidden -- downstream commits cite rule ids.
 
 ## Adding a rule
 
-- Cite the upstream you derive it from, or mark `estate-original`.
+- Cite the upstream you derive it from, or mark `Pens-original`.
 - Include a Correct / Avoid pair.
 - Include a Why paragraph that names the failure mode the rule prevents.
 - Add the rule to `CHANGELOG.md` under `[Unreleased]`.

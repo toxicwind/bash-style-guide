@@ -1,5 +1,5 @@
 #!/bin/bash
-# example: violations of the estate conventions. Do not copy.
+# example: violations of the Pens conventions. Do not copy.
 # (Written without strict mode on purpose -- this file is a negative example.)
 
 function foo {

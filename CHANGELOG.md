@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to the estate bash-style-guide are documented here.
+All notable changes to the Pens bash-style-guide are documented here.
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [1.0.0] - 2026-10-10

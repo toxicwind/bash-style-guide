@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ---
-# example: demonstrate the estate conventions on a small script.
+# example: demonstrate the Pens conventions on a small script.
 # ---
 
 set -o errexit
