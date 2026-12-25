@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ---
-# ~/.bashrc - interactive Bash configuration for the estate.
+# ~/.bashrc - interactive Bash configuration for the pens.
 #
 # Twelve numbered sections, in load order. Section 12 loads last; ble.sh
 # and starship depend on this ordering. Every tool integration is guarded
@@ -9,7 +9,7 @@
 # Escape hatches
 #   BASH_EVALCACHE_DISABLE=true      skip the cache, eval every time
 #   BASH_EVALCACHE_FORCE=1           regenerate the cache once
-#   ESTATE_AUTO_JJ=0                 disable jj auto-colocation
+#   PENS_AUTO_JJ=0                 disable jj auto-colocation
 #   PI_DISABLE_UUTILS_BUILTINS=0     re-enable uutils builtins
 #
 # Related files
@@ -250,8 +250,8 @@ fi
 
 [ -f "$HOME/.bashrc.local" ] && source "$HOME/.bashrc.local"
 
-[ -f "${SKILLS_LIB:-$HOME/.tau/skills/lib}/estate.sh" ] && \
-  . "${SKILLS_LIB:-$HOME/.tau/skills/lib}/estate.sh"
+[ -f "${SKILLS_LIB:-$HOME/.tau/skills/lib}/pens.sh" ] && \
+  . "${SKILLS_LIB:-$HOME/.tau/skills/lib}/pens.sh"
 : "${SKILLS_HOME:=$HOME/.tau/skills}"
 : "${README_SKILL_DIR:=$SKILLS_HOME/readme}"
 export README_SKILL_DIR
@@ -264,25 +264,25 @@ export README_SKILL_MD="$README_SKILL_DIR/SKILL.md"
   . "/home/toxic/.config/bloodhound/aliases.sh"
 set +H
 
-_estate_jj_adopt() {
-  [ "${ESTATE_AUTO_JJ:-1}" = "0" ] && return 0
+_pens_jj_adopt() {
+  [ "${PENS_AUTO_JJ:-1}" = "0" ] && return 0
   local d="$PWD"
   [ -d "$d/.git" ] || return 0
   [ -d "$d/.jj" ] && return 0
   command -v jj >/dev/null 2>&1 || return 0
   [ "$(git -C "$d" rev-parse --is-bare-repository 2>/dev/null)" = "true" ] && return 0
   if jj git init --colocate >/dev/null 2>&1; then
-    echo "jj: auto-colocated $d (ESTATE_AUTO_JJ=0 to disable)"
+    echo "jj: auto-colocated $d (PENS_AUTO_JJ=0 to disable)"
   fi
 }
 case ";${PROMPT_COMMAND:-};" in
-  *";_estate_jj_adopt;"*) ;;
-  *) PROMPT_COMMAND="${PROMPT_COMMAND:+${PROMPT_COMMAND};}_estate_jj_adopt" ;;
+  *";_pens_jj_adopt;"*) ;;
+  *) PROMPT_COMMAND="${PROMPT_COMMAND:+${PROMPT_COMMAND};}_pens_jj_adopt" ;;
 esac
 
-[ -f "$HOME/estate/config/flock-ssot/ports.env" ] && \
-  set -a && . "$HOME/estate/config/flock-ssot/ports.env" && set +a
-[ -f "$HOME/estate/config/flock-ssot/flock.env" ] && \
-  set -a && . "$HOME/estate/config/flock-ssot/flock.env" && set +a
+[ -f "$HOME/pens/config/flock-ssot/ports.env" ] && \
+  set -a && . "$HOME/pens/config/flock-ssot/ports.env" && set +a
+[ -f "$HOME/pens/config/flock-ssot/flock.env" ] && \
+  set -a && . "$HOME/pens/config/flock-ssot/flock.env" && set +a
 
 export PI_DISABLE_UUTILS_BUILTINS=1

@@ -58,7 +58,7 @@ Platform (NixOS/macOS/Nix), `env` vs absolute paths, non-interactive shells,
 anything where the naive rule would misfire.
 
 ## Open questions
-Every [NEEDS CLARIFICATION] item, restated with your recommended resolution.
+Every [NEEDS CLARIFICATION] item, rpensd with your recommended resolution.
 ```
 
 ## Definition of done for this phase

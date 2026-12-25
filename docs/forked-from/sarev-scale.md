@@ -4,7 +4,7 @@ Source: https://github.com/sarev/scale
 
 ## Rule adopted
 
-- Why-not-what comment standard. The restatement filter ("increment the
+- Why-not-what comment standard. The rpensment filter ("increment the
   counter") is rejected.
 
 ## Quoted text from upstream

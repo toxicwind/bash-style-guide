@@ -1,4 +1,4 @@
-# ShellCheck configuration for the estate bash-style-guide.
+# ShellCheck configuration for the pens bash-style-guide.
 # See: https://www.shellcheck.net/wiki/Config
 
 shell=bash

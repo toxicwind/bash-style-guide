@@ -186,7 +186,7 @@ count=$((count + 1))     # correct: assignment rc is 0
 
 **State why, not what. A comment that narrates the line below it is deleted, not edited.**
 
-**Why.** [sarev/scale](https://github.com/sarev/scale) runs a restatement filter: "A comment that just narrates the line below it (increment the counter) is rejected." The Pens adopts this standard.
+**Why.** [sarev/scale](https://github.com/sarev/scale) runs a rpensment filter: "A comment that just narrates the line below it (increment the counter) is rejected." The Pens adopts this standard.
 
 **Correct.**
 
@@ -202,7 +202,7 @@ curl --retry 3 "$url"
 curl --retry 3 "$url"
 ```
 
-**R-1001.** Comments explain why. Restatement comments are removed.
+**R-1001.** Comments explain why. Rpensment comments are removed.
 
 **R-1002.** Preserve hand-written rationale verbatim when editing a file.
 
